@@ -1,0 +1,18 @@
+{
+  "name": "api-produtos",
+  "version": "1.0.0",
+  "description": "API de Produtos da Mercearia Bom Preço (Node.js, MVC e MySQL)",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2",
+    "mysql2": "^3.11.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
